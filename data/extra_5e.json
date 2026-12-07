@@ -1,0 +1,1379 @@
+[
+ {
+  "name": "Amigos",
+  "aliases": [
+   "Amistad",
+   "Friends"
+  ],
+  "level": 0,
+  "school": "Encantamiento",
+  "castingTime": "1 acción",
+  "range": "Lanzador",
+  "components": "S, M (un poco de maquillaje)",
+  "duration": "Concentración, hasta 1 minuto",
+  "classes": [
+   "Bardo",
+   "Brujo",
+   "Hechicero",
+   "Mago"
+  ],
+  "source": "Manual del Jugador",
+  "description": "Mientras dure el conjuro, tienes ventaja en todas las pruebas de Carisma que hagas contra una criatura de tu elección que no te sea hostil.\n\nCuando el conjuro termina, la criatura se da cuenta de que usaste magia para influir en su ánimo y se vuelve hostil hacia ti. Una criatura propensa a la violencia podría atacarte; otra podría buscar venganza de otras formas, a elección del GM, según cómo hayas tratado con ella."
+ },
+ {
+  "name": "Guardia de cuchillas",
+  "aliases": [
+   "Ilusión de Cuchillas",
+   "Blade Ward"
+  ],
+  "level": 0,
+  "school": "Abjuración",
+  "castingTime": "1 acción",
+  "range": "Lanzador",
+  "components": "V, S",
+  "duration": "1 asalto",
+  "classes": [
+   "Bardo",
+   "Brujo",
+   "Hechicero",
+   "Mago"
+  ],
+  "source": "Manual del Jugador",
+  "description": "Trazas en el aire un signo protector. Hasta el final de tu siguiente turno, tienes resistencia al daño contundente, cortante y perforante que te causen los ataques con armas."
+ },
+ {
+  "name": "Látigo de espinas",
+  "aliases": [
+   "Latigazo de Espinas",
+   "Thorn Whip"
+  ],
+  "level": 0,
+  "school": "Transmutación",
+  "castingTime": "1 acción",
+  "range": "9 m",
+  "components": "V, S, M (el tallo de una planta con espinas)",
+  "duration": "Instantáneo",
+  "classes": [
+   "Druida"
+  ],
+  "source": "Manual del Jugador",
+  "damage": "1d6",
+  "description": "Haces brotar un látigo largo y espinoso que azota a una criatura dentro del alcance. Haz un ataque de conjuro cuerpo a cuerpo contra ella. Si impacta, recibe 1d6 de daño perforante y, si es de tamaño Grande o menor, la atraes hasta 3 m hacia ti.\n\nEl daño aumenta en 1d6 al llegar a nivel 5 (2d6), 11 (3d6) y 17 (4d6)."
+ },
+ {
+  "name": "Armadura de Agathys",
+  "aliases": [
+   "Armor of Agathys"
+  ],
+  "level": 1,
+  "school": "Abjuración",
+  "castingTime": "1 acción",
+  "range": "Lanzador",
+  "components": "V, S, M (una copa de agua)",
+  "duration": "1 hora",
+  "classes": [
+   "Brujo"
+  ],
+  "source": "Manual del Jugador",
+  "damage": "5",
+  "description": "Una escarcha mágica te cubre a ti y a tu equipo. Obtienes 5 puntos de golpe temporales mientras dure el conjuro. Si una criatura te impacta con un ataque cuerpo a cuerpo mientras conservas estos puntos de golpe temporales, recibe 5 de daño de frío.",
+  "higherLevels": "Con un espacio de nivel 2 o superior, tanto los puntos de golpe temporales como el daño de frío aumentan en 5 por cada nivel por encima del 1."
+ },
+ {
+  "name": "Brazos de Hadar",
+  "aliases": [
+   "Arms of Hadar"
+  ],
+  "level": 1,
+  "school": "Conjuración",
+  "castingTime": "1 acción",
+  "range": "Lanzador (radio de 3 m)",
+  "components": "V, S",
+  "duration": "Instantáneo",
+  "classes": [
+   "Brujo"
+  ],
+  "source": "Manual del Jugador",
+  "damage": "2d6",
+  "description": "Invocas el poder de Hadar y unos tentáculos oscuros surgen a tu alrededor. Cada criatura a 3 m o menos de ti hace una tirada de salvación de Fuerza. Si la falla, recibe 2d6 de daño necrótico y no puede usar reacciones hasta el inicio de su siguiente turno. Si la supera, recibe la mitad del daño y no sufre más efectos.",
+  "higherLevels": "Con un espacio de nivel 2 o superior, el daño aumenta en 1d6 por cada nivel por encima del 1."
+ },
+ {
+  "name": "Castigo abrasador",
+  "aliases": [
+   "Castigo Abrasador",
+   "Searing Smite"
+  ],
+  "level": 1,
+  "school": "Evocación",
+  "castingTime": "1 acción adicional",
+  "range": "Lanzador",
+  "components": "V",
+  "duration": "Concentración, hasta 1 minuto",
+  "classes": [
+   "Paladín"
+  ],
+  "source": "Manual del Jugador",
+  "damage": "1d6",
+  "description": "La próxima vez que impactes a una criatura con un ataque de arma cuerpo a cuerpo mientras dure el conjuro, tu arma se enciende con un fuego blanco: el ataque inflige 1d6 de daño de fuego adicional y el objetivo empieza a arder.\n\nAl principio de cada uno de sus turnos hasta que el conjuro termine, el objetivo hace una tirada de salvación de Constitución. Si la falla, recibe 1d6 de daño de fuego; si la supera, el conjuro termina. El objetivo, u otra criatura a su lado, puede usar su acción para apagar las llamas, lo que también termina el conjuro.",
+  "higherLevels": "Con un espacio de nivel 2 o superior, el daño adicional inicial aumenta en 1d6 por cada nivel por encima del 1."
+ },
+ {
+  "name": "Castigo atronador",
+  "aliases": [
+   "Castigo Atronador",
+   "Thunderous Smite"
+  ],
+  "level": 1,
+  "school": "Evocación",
+  "castingTime": "1 acción adicional",
+  "range": "Lanzador",
+  "components": "V",
+  "duration": "Concentración, hasta 1 minuto",
+  "classes": [
+   "Paladín"
+  ],
+  "source": "Manual del Jugador",
+  "damage": "2d6",
+  "description": "La primera vez que impactes con un ataque de arma cuerpo a cuerpo mientras dure el conjuro, tu arma retumba con un trueno audible a 90 m. El ataque inflige 2d6 de daño de trueno adicional. Además, si el objetivo es una criatura, debe superar una tirada de salvación de Fuerza o será empujado 3 m lejos de ti y quedará derribado."
+ },
+ {
+  "name": "Castigo colérico",
+  "aliases": [
+   "Castigo Colérico",
+   "Castigo furioso",
+   "Wrathful Smite"
+  ],
+  "level": 1,
+  "school": "Evocación",
+  "castingTime": "1 acción adicional",
+  "range": "Lanzador",
+  "components": "V",
+  "duration": "Concentración, hasta 1 minuto",
+  "classes": [
+   "Paladín"
+  ],
+  "source": "Manual del Jugador",
+  "damage": "1d6",
+  "description": "La próxima vez que impactes con un ataque de arma cuerpo a cuerpo mientras dure el conjuro, el ataque inflige 1d6 de daño psíquico adicional. Además, si el objetivo es una criatura, debe superar una tirada de salvación de Sabiduría o quedará asustado de ti hasta que el conjuro termine.\n\nComo acción, la criatura asustada puede hacer una prueba de Sabiduría contra tu CD de salvación de conjuros para sobreponerse; si la supera, el conjuro termina."
+ },
+ {
+  "name": "Duelo compelido",
+  "aliases": [
+   "Duelo Compelido",
+   "Duelo forzado",
+   "Compelled Duel"
+  ],
+  "level": 1,
+  "school": "Encantamiento",
+  "castingTime": "1 acción adicional",
+  "range": "9 m",
+  "components": "V",
+  "duration": "Concentración, hasta 1 minuto",
+  "classes": [
+   "Paladín"
+  ],
+  "source": "Manual del Jugador",
+  "description": "Desafías a una criatura que puedas ver dentro del alcance. Debe hacer una tirada de salvación de Sabiduría. Si la falla, se siente obligada a enfrentarse a ti mientras dure el conjuro: tiene desventaja en las tiradas de ataque contra criaturas que no seas tú, y si quiere moverse a un lugar a más de 9 m de ti, debe superar otra salvación de Sabiduría o no podrá hacer ese movimiento.\n\nEl conjuro termina si atacas a otra criatura, lanzas un conjuro contra un enemigo distinto del objetivo, un aliado tuyo daña al objetivo o terminas tu turno a más de 9 m de él."
+ },
+ {
+  "name": "Golpe atrapador",
+  "aliases": [
+   "Golpe Atrapador",
+   "Golpe Apresador",
+   "Ensnaring Strike"
+  ],
+  "level": 1,
+  "school": "Conjuración",
+  "castingTime": "1 acción adicional",
+  "range": "Lanzador",
+  "components": "V",
+  "duration": "Concentración, hasta 1 minuto",
+  "classes": [
+   "Explorador"
+  ],
+  "source": "Manual del Jugador",
+  "damage": "1d6",
+  "description": "La próxima vez que impactes a una criatura con un ataque de arma mientras dure el conjuro, brotan enredaderas espinosas en el punto del impacto y el objetivo debe superar una tirada de salvación de Fuerza o quedará apresado por ellas hasta que el conjuro termine. Una criatura Grande o mayor tiene ventaja en esta salvación. Si la supera, las enredaderas se marchitan.\n\nMientras esté apresado, recibe 1d6 de daño perforante al principio de cada uno de sus turnos. Él, u otra criatura a su alcance, puede usar una acción para hacer una prueba de Fuerza contra tu CD de salvación de conjuros; si la supera, se libera.",
+  "higherLevels": "Con un espacio de nivel 2 o superior, el daño aumenta en 1d6 por cada nivel por encima del 1."
+ },
+ {
+  "name": "Lluvia de espinas",
+  "aliases": [
+   "Lluvia de Espinas",
+   "Tormenta de espinas",
+   "Hail of Thorns"
+  ],
+  "level": 1,
+  "school": "Conjuración",
+  "castingTime": "1 acción adicional",
+  "range": "Lanzador",
+  "components": "V",
+  "duration": "Concentración, hasta 1 minuto",
+  "classes": [
+   "Explorador"
+  ],
+  "source": "Manual del Jugador",
+  "damage": "1d10",
+  "description": "La próxima vez que impactes a una criatura con un ataque de arma a distancia mientras dure el conjuro, la munición estalla en una ráfaga de espinas. Además del efecto normal del ataque, el objetivo y cada criatura a 1,5 m o menos de él hacen una tirada de salvación de Destreza: reciben 1d10 de daño perforante si la fallan, o la mitad si la superan.",
+  "higherLevels": "Con un espacio de nivel 2 o superior, el daño aumenta en 1d10 por cada nivel por encima del 1 (hasta un máximo de 6d10)."
+ },
+ {
+  "name": "Maleficio",
+  "aliases": [
+   "Maldición",
+   "Hex"
+  ],
+  "level": 1,
+  "school": "Encantamiento",
+  "castingTime": "1 acción adicional",
+  "range": "27 m",
+  "components": "V, S, M (el ojo petrificado de un tritón)",
+  "duration": "Concentración, hasta 1 hora",
+  "classes": [
+   "Brujo"
+  ],
+  "source": "Manual del Jugador",
+  "damage": "1d6",
+  "description": "Maldices a una criatura que puedas ver dentro del alcance. Hasta que el conjuro termine, infliges 1d6 de daño necrótico adicional al objetivo cada vez que lo impactes con un ataque. Elige también una característica al lanzarlo: el objetivo tiene desventaja en las pruebas de esa característica.\n\nSi el objetivo llega a 0 puntos de golpe antes de que termine el conjuro, en un turno posterior puedes usar una acción adicional para trasladar la maldición a otra criatura.\n\nLevantar maldición lanzado sobre el objetivo termina este conjuro antes de tiempo.",
+  "higherLevels": "Con un espacio de nivel 3 o 4 puedes mantener la concentración hasta 8 horas. Con un espacio de nivel 5 o superior, hasta 24 horas."
+ },
+ {
+  "name": "Orbe cromático",
+  "aliases": [
+   "Orbe Cromático",
+   "Chromatic Orb"
+  ],
+  "level": 1,
+  "school": "Evocación",
+  "castingTime": "1 acción",
+  "range": "27 m",
+  "components": "V, S, M (un diamante que valga al menos 50 po)",
+  "duration": "Instantáneo",
+  "classes": [
+   "Hechicero",
+   "Mago"
+  ],
+  "source": "Manual del Jugador",
+  "damage": "3d8",
+  "description": "Lanzas una esfera de energía de 10 cm de diámetro contra una criatura que puedas ver dentro del alcance. Eliges si es de ácido, frío, fuego, relámpago, veneno o trueno. Haz un ataque de conjuro a distancia; si impacta, la criatura recibe 3d8 de daño del tipo elegido.",
+  "higherLevels": "Con un espacio de nivel 2 o superior, el daño aumenta en 1d8 por cada nivel por encima del 1."
+ },
+ {
+  "name": "Rayo de bruja",
+  "aliases": [
+   "Rayo de Bruja",
+   "Rayo de hechicería",
+   "Witch Bolt"
+  ],
+  "level": 1,
+  "school": "Evocación",
+  "castingTime": "1 acción",
+  "range": "9 m",
+  "components": "V, S, M (una ramita de un árbol alcanzado por un rayo)",
+  "duration": "Concentración, hasta 1 minuto",
+  "classes": [
+   "Brujo",
+   "Hechicero",
+   "Mago"
+  ],
+  "source": "Manual del Jugador",
+  "damage": "1d12",
+  "description": "Un haz de energía azul crepitante se lanza contra una criatura dentro del alcance y crea un arco eléctrico entre tú y ella. Haz un ataque de conjuro a distancia; si impacta, recibe 1d12 de daño de relámpago.\n\nEn cada uno de tus turnos mientras dure el conjuro, puedes usar tu acción para infligirle automáticamente 1d12 de daño de relámpago. El conjuro termina si usas tu acción para otra cosa, si el objetivo queda fuera del alcance o si tiene cobertura total contra ti.",
+  "higherLevels": "Con un espacio de nivel 2 o superior, el daño inicial aumenta en 1d12 por cada nivel por encima del 1."
+ },
+ {
+  "name": "Rayo nauseabundo",
+  "aliases": [
+   "Rayo de Enfermedad",
+   "Ray of Sickness"
+  ],
+  "level": 1,
+  "school": "Nigromancia",
+  "castingTime": "1 acción",
+  "range": "18 m",
+  "components": "V, S",
+  "duration": "Instantáneo",
+  "classes": [
+   "Hechicero",
+   "Mago"
+  ],
+  "source": "Manual del Jugador",
+  "damage": "2d8",
+  "description": "Disparas un rayo de energía verdosa contra una criatura dentro del alcance. Haz un ataque de conjuro a distancia; si impacta, recibe 2d8 de daño de veneno y debe hacer una tirada de salvación de Constitución. Si la falla, también queda envenenada hasta el final de tu siguiente turno.",
+  "higherLevels": "Con un espacio de nivel 2 o superior, el daño aumenta en 1d8 por cada nivel por encima del 1."
+ },
+ {
+  "name": "Susurros disonantes",
+  "aliases": [
+   "Susurros Disonantes",
+   "Susurros discordantes",
+   "Dissonant Whispers"
+  ],
+  "level": 1,
+  "school": "Encantamiento",
+  "castingTime": "1 acción",
+  "range": "18 m",
+  "components": "V",
+  "duration": "Instantáneo",
+  "classes": [
+   "Bardo"
+  ],
+  "source": "Manual del Jugador",
+  "damage": "3d6",
+  "description": "Susurras una melodía discordante que solo oye una criatura de tu elección dentro del alcance. Hace una tirada de salvación de Sabiduría. Si la falla, recibe 3d6 de daño psíquico y debe usar inmediatamente su reacción, si la tiene disponible, para alejarse de ti tanto como le permita su velocidad (sin meterse en terreno peligroso evidente). Si la supera, recibe la mitad del daño y no huye. Una criatura sorda supera la salvación automáticamente.",
+  "higherLevels": "Con un espacio de nivel 2 o superior, el daño aumenta en 1d6 por cada nivel por encima del 1."
+ },
+ {
+  "name": "Cordón de flechas",
+  "aliases": [
+   "Cordón de Flechas",
+   "Cordon of Arrows"
+  ],
+  "level": 2,
+  "school": "Transmutación",
+  "castingTime": "1 acción",
+  "range": "1,5 m",
+  "components": "V, S, M (cuatro o más flechas o virotes)",
+  "duration": "8 horas",
+  "classes": [
+   "Explorador"
+  ],
+  "source": "Manual del Jugador",
+  "damage": "1d6",
+  "description": "Clavas cuatro piezas de munición no mágica en el suelo dentro del alcance y les infundes magia para proteger la zona. Hasta que el conjuro termine, cuando una criatura distinta de ti se acerque a 9 m o menos de la munición por primera vez en un turno o termine su turno allí, una pieza sale volando hacia ella. La criatura debe superar una tirada de salvación de Destreza o recibir 1d6 de daño perforante. Esa pieza queda destruida. El conjuro termina cuando no queda munición.\n\nAl lanzarlo puedes designar criaturas a las que la munición ignorará.",
+  "higherLevels": "Con un espacio de nivel 3 o superior, la munición que puedes encantar aumenta en dos por cada nivel por encima del 2."
+ },
+ {
+  "name": "Corona de locura",
+  "aliases": [
+   "Corona de Locura",
+   "Corona de la locura",
+   "Crown of Madness"
+  ],
+  "level": 2,
+  "school": "Encantamiento",
+  "castingTime": "1 acción",
+  "range": "36 m",
+  "components": "V, S",
+  "duration": "Concentración, hasta 1 minuto",
+  "classes": [
+   "Bardo",
+   "Brujo",
+   "Hechicero",
+   "Mago"
+  ],
+  "source": "Manual del Jugador",
+  "description": "Un humanoide que puedas ver dentro del alcance debe superar una tirada de salvación de Sabiduría o quedará hechizado por ti mientras dure el conjuro. Mientras esté hechizado, una corona retorcida de hierro dentado aparece sobre su cabeza.\n\nEn cada uno de sus turnos, antes de moverse, debe hacer un ataque cuerpo a cuerpo contra una criatura distinta de sí misma que tú elijas mentalmente. Si no eliges a nadie o no hay nadie a su alcance, actúa con normalidad.\n\nEn tus turnos siguientes debes usar tu acción para mantener el control o el conjuro termina. Además, el objetivo repite la salvación al final de cada uno de sus turnos y, si la supera, el conjuro termina."
+ },
+ {
+  "name": "Fuerza fantasmal",
+  "aliases": [
+   "Fuerza Fantasmal",
+   "Phantasmal Force"
+  ],
+  "level": 2,
+  "school": "Ilusionismo",
+  "castingTime": "1 acción",
+  "range": "18 m",
+  "components": "V, S, M (un poco de vellón)",
+  "duration": "Concentración, hasta 1 minuto",
+  "classes": [
+   "Bardo",
+   "Brujo",
+   "Hechicero",
+   "Mago"
+  ],
+  "source": "Manual del Jugador",
+  "damage": "1d6",
+  "description": "Plantas una ilusión en la mente de una criatura que puedas ver dentro del alcance. Debe hacer una tirada de salvación de Inteligencia; si la supera, el conjuro no tiene efecto. Si la falla, creas un objeto, criatura u otro fenómeno visible fantasmal de hasta un cubo de 3 m que solo ella percibe mientras dure el conjuro.\n\nEl objetivo cree que el fantasma es real y racionaliza cualquier incoherencia. Puede usar una acción para examinarlo con una prueba de Inteligencia (Investigación) contra tu CD; si la supera, descubre la ilusión y el conjuro termina.\n\nSi el fantasma puede causar daño (un fuego, un puente que se hunde, una criatura que ataca), el objetivo recibe 1d6 de daño psíquico en cada uno de tus turnos mientras esté dentro de él o a 1,5 m o menos, y lo percibe como del tipo apropiado."
+ },
+ {
+  "name": "Nube de dagas",
+  "aliases": [
+   "Nube de Puñales",
+   "Cloud of Daggers"
+  ],
+  "level": 2,
+  "school": "Conjuración",
+  "castingTime": "1 acción",
+  "range": "18 m",
+  "components": "V, S, M (un trozo de cristal)",
+  "duration": "Concentración, hasta 1 minuto",
+  "classes": [
+   "Bardo",
+   "Brujo",
+   "Hechicero",
+   "Mago"
+  ],
+  "source": "Manual del Jugador",
+  "damage": "4d4",
+  "description": "Llenas el aire con dagas giratorias en un cubo de 1,5 m de lado centrado en un punto dentro del alcance. Una criatura recibe 4d4 de daño cortante cuando entra en la zona por primera vez en un turno o empieza su turno en ella.",
+  "higherLevels": "Con un espacio de nivel 3 o superior, el daño aumenta en 2d4 por cada nivel por encima del 2."
+ },
+ {
+  "name": "Sentidos de bestia",
+  "aliases": [
+   "Sentido de Bestia",
+   "Sentidos de la bestia",
+   "Beast Sense"
+  ],
+  "level": 2,
+  "school": "Adivinación",
+  "ritual": true,
+  "castingTime": "1 acción",
+  "range": "Toque",
+  "components": "S",
+  "duration": "Concentración, hasta 1 hora",
+  "classes": [
+   "Druida",
+   "Explorador"
+  ],
+  "source": "Manual del Jugador",
+  "description": "Tocas a una bestia voluntaria. Mientras dure el conjuro, puedes usar tu acción para ver a través de sus ojos y oír lo que oye, hasta el inicio de tu siguiente turno, y obtienes los beneficios de sus sentidos especiales. Mientras tanto estás ciego y sordo respecto a tu propio entorno."
+ },
+ {
+  "name": "Arma elemental",
+  "aliases": [
+   "Arma Elemental",
+   "Elemental Weapon"
+  ],
+  "level": 3,
+  "school": "Transmutación",
+  "castingTime": "1 acción",
+  "range": "Toque",
+  "components": "V, S",
+  "duration": "Concentración, hasta 1 hora",
+  "classes": [
+   "Paladín"
+  ],
+  "source": "Manual del Jugador",
+  "damage": "1d4",
+  "description": "Un arma no mágica que toques se vuelve mágica. Elige ácido, frío, fuego, relámpago o trueno. Mientras dure el conjuro, el arma da un bonificador de +1 a las tiradas de ataque e inflige 1d4 de daño adicional del tipo elegido al impactar.",
+  "higherLevels": "Con un espacio de nivel 5 o 6, el bonificador sube a +2 y el daño adicional a 2d4. Con un espacio de nivel 7 o superior, +3 y 3d4."
+ },
+ {
+  "name": "Aura de vitalidad",
+  "aliases": [
+   "Aura de Vitalidad",
+   "Aura of Vitality"
+  ],
+  "level": 3,
+  "school": "Evocación",
+  "castingTime": "1 acción",
+  "range": "Lanzador (radio de 9 m)",
+  "components": "V",
+  "duration": "Concentración, hasta 1 minuto",
+  "classes": [
+   "Paladín"
+  ],
+  "source": "Manual del Jugador",
+  "damage": "2d6",
+  "description": "Una energía curativa irradia de ti en un aura de 9 m de radio. Hasta que el conjuro termine, el aura se mueve contigo. Puedes usar una acción adicional para que una criatura dentro del aura (tú incluido) recupere 2d6 puntos de golpe."
+ },
+ {
+  "name": "Castigo cegador",
+  "aliases": [
+   "Castigo Cegador",
+   "Blinding Smite"
+  ],
+  "level": 3,
+  "school": "Evocación",
+  "castingTime": "1 acción adicional",
+  "range": "Lanzador",
+  "components": "V",
+  "duration": "Concentración, hasta 1 minuto",
+  "classes": [
+   "Paladín"
+  ],
+  "source": "Manual del Jugador",
+  "damage": "3d8",
+  "description": "La próxima vez que impactes con un ataque de arma cuerpo a cuerpo mientras dure el conjuro, tu arma estalla en una luz cegadora. El ataque inflige 3d8 de daño radiante adicional y el objetivo debe superar una tirada de salvación de Constitución o quedará cegado hasta que el conjuro termine.\n\nLa criatura cegada repite la salvación al final de cada uno de sus turnos; si la supera, deja de estar cegada."
+ },
+ {
+  "name": "Conjurar andanada",
+  "aliases": [
+   "Conjurar Andanada",
+   "Conjurar descarga de proyectiles",
+   "Conjure Barrage"
+  ],
+  "level": 3,
+  "school": "Conjuración",
+  "castingTime": "1 acción",
+  "range": "Lanzador (cono de 18 m)",
+  "components": "V, S, M (una pieza de munición o un arma arrojadiza)",
+  "duration": "Instantáneo",
+  "classes": [
+   "Explorador"
+  ],
+  "source": "Manual del Jugador",
+  "damage": "3d8",
+  "description": "Lanzas una pieza de munición o un arma arrojadiza y la conviertes en decenas de copias que vuelan en un cono de 18 m. Cada criatura en el cono hace una tirada de salvación de Destreza: recibe 3d8 de daño del mismo tipo que el arma o munición si la falla, o la mitad si la supera."
+ },
+ {
+  "name": "Fingir muerte",
+  "aliases": [
+   "Fingir Muerte",
+   "Feign Death"
+  ],
+  "level": 3,
+  "school": "Nigromancia",
+  "ritual": true,
+  "castingTime": "1 acción",
+  "range": "Toque",
+  "components": "V, S, M (una pizca de tierra de cementerio)",
+  "duration": "1 hora",
+  "classes": [
+   "Bardo",
+   "Clérigo",
+   "Druida",
+   "Mago"
+  ],
+  "source": "Manual del Jugador",
+  "description": "Tocas a una criatura voluntaria y la sumes en un estado cataléptico indistinguible de la muerte. Mientras dure el conjuro, parece muerta a cualquier inspección externa y a los conjuros que determinan su estado.\n\nEl objetivo está cegado e incapacitado y su velocidad es 0. Tiene resistencia a todo el daño excepto el psíquico. Si estaba enfermo o envenenado al lanzarlo, o lo queda mientras dura, la enfermedad o el veneno no le afectan hasta que el conjuro termine. Puedes terminar el conjuro con una acción."
+ },
+ {
+  "name": "Flecha relampagueante",
+  "aliases": [
+   "Flecha Relampagueante",
+   "Flecha de relámpago",
+   "Lightning Arrow"
+  ],
+  "level": 3,
+  "school": "Transmutación",
+  "castingTime": "1 acción adicional",
+  "range": "Lanzador",
+  "components": "V, S",
+  "duration": "Concentración, hasta 1 minuto",
+  "classes": [
+   "Explorador"
+  ],
+  "source": "Manual del Jugador",
+  "damage": "4d8",
+  "description": "La próxima vez que hagas un ataque a distancia con arma mientras dure el conjuro, la munición (o el arma arrojadiza) se convierte en un rayo. Haz la tirada de ataque normalmente. Si impacta, el objetivo recibe 4d8 de daño de relámpago en lugar del daño normal del arma; si falla, recibe la mitad.\n\nTanto si impacta como si no, cada criatura a 3 m o menos del objetivo hace una tirada de salvación de Destreza: recibe 2d8 de daño de relámpago si la falla, o la mitad si la supera. Después, la munición recupera su forma normal.",
+  "higherLevels": "Con un espacio de nivel 4 o superior, ambos daños aumentan en 1d8 por cada nivel por encima del 3."
+ },
+ {
+  "name": "Hambre de Hadar",
+  "aliases": [
+   "Hunger of Hadar"
+  ],
+  "level": 3,
+  "school": "Conjuración",
+  "castingTime": "1 acción",
+  "range": "45 m",
+  "components": "V, S, M (un tentáculo de pulpo en escabeche)",
+  "duration": "Concentración, hasta 1 minuto",
+  "classes": [
+   "Brujo"
+  ],
+  "source": "Manual del Jugador",
+  "damage": "2d6",
+  "description": "Abres un portal al vacío entre las estrellas: una esfera de oscuridad de 6 m de radio centrada en un punto dentro del alcance. Ninguna luz, ni siquiera mágica, la ilumina, y las criaturas totalmente dentro están cegadas. La zona es terreno difícil.\n\nCualquier criatura que empiece su turno en la zona recibe 2d6 de daño de frío. Cualquier criatura que termine su turno en ella debe superar una tirada de salvación de Destreza o recibir 2d6 de daño de ácido, mientras unos tentáculos lechosos la rozan."
+ },
+ {
+  "name": "Manto del cruzado",
+  "aliases": [
+   "Manto del Cruzado",
+   "Crusader's Mantle"
+  ],
+  "level": 3,
+  "school": "Evocación",
+  "castingTime": "1 acción",
+  "range": "Lanzador (radio de 9 m)",
+  "components": "V",
+  "duration": "Concentración, hasta 1 minuto",
+  "classes": [
+   "Paladín"
+  ],
+  "source": "Manual del Jugador",
+  "damage": "1d4",
+  "description": "Un poder sagrado irradia de ti en un aura de 9 m de radio que se mueve contigo. Mientras dure el conjuro, cada criatura no hostil dentro del aura (tú incluido) inflige 1d4 de daño radiante adicional cuando impacta con un ataque de arma."
+ },
+ {
+  "name": "Aura de pureza",
+  "aliases": [
+   "Aura de Pureza",
+   "Aura of Purity"
+  ],
+  "level": 4,
+  "school": "Abjuración",
+  "castingTime": "1 acción",
+  "range": "Lanzador (radio de 9 m)",
+  "components": "V",
+  "duration": "Concentración, hasta 10 minutos",
+  "classes": [
+   "Paladín"
+  ],
+  "source": "Manual del Jugador",
+  "description": "Una energía purificadora irradia de ti en un aura de 9 m de radio que se mueve contigo. Mientras dure el conjuro, cada criatura no hostil dentro del aura (tú incluido) no puede contraer enfermedades, tiene resistencia al daño de veneno y tiene ventaja en las tiradas de salvación contra quedar cegada, hechizada, ensordecida, asustada, paralizada, envenenada o aturdida."
+ },
+ {
+  "name": "Aura de vida",
+  "aliases": [
+   "Aura de Vida",
+   "Aura of Life"
+  ],
+  "level": 4,
+  "school": "Abjuración",
+  "castingTime": "1 acción",
+  "range": "Lanzador (radio de 9 m)",
+  "components": "V",
+  "duration": "Concentración, hasta 10 minutos",
+  "classes": [
+   "Paladín"
+  ],
+  "source": "Manual del Jugador",
+  "description": "Una energía vital irradia de ti en un aura de 9 m de radio que se mueve contigo. Mientras dure el conjuro, cada criatura no hostil dentro del aura (tú incluido) tiene resistencia al daño necrótico y su máximo de puntos de golpe no puede reducirse. Además, una criatura viva no hostil que empiece su turno en el aura con 0 puntos de golpe recupera 1 punto de golpe."
+ },
+ {
+  "name": "Castigo asombroso",
+  "aliases": [
+   "Castigo Asombroso",
+   "Castigo abrumador",
+   "Staggering Smite"
+  ],
+  "level": 4,
+  "school": "Evocación",
+  "castingTime": "1 acción adicional",
+  "range": "Lanzador",
+  "components": "V",
+  "duration": "Concentración, hasta 1 minuto",
+  "classes": [
+   "Paladín"
+  ],
+  "source": "Manual del Jugador",
+  "damage": "4d6",
+  "description": "La próxima vez que impactes con un ataque de arma cuerpo a cuerpo mientras dure el conjuro, el arma atraviesa también la mente del objetivo. El ataque inflige 4d6 de daño psíquico adicional y el objetivo debe hacer una tirada de salvación de Sabiduría. Si la falla, tiene desventaja en las tiradas de ataque y pruebas de característica y no puede usar reacciones hasta el final de su siguiente turno."
+ },
+ {
+  "name": "Enredadera asidora",
+  "aliases": [
+   "Enredadera Asidora",
+   "Enredadera",
+   "Grasping Vine"
+  ],
+  "level": 4,
+  "school": "Conjuración",
+  "castingTime": "1 acción adicional",
+  "range": "9 m",
+  "components": "V, S",
+  "duration": "Concentración, hasta 1 minuto",
+  "classes": [
+   "Druida",
+   "Explorador"
+  ],
+  "source": "Manual del Jugador",
+  "description": "Haces brotar una enredadera en un espacio sin ocupar de suelo que puedas ver dentro del alcance. Al lanzar el conjuro, y como acción adicional en cada uno de tus turnos mientras dure, puedes ordenarle que azote a una criatura a 9 m o menos de ella que puedas ver. Esa criatura debe superar una tirada de salvación de Destreza o será arrastrada 6 m hacia la enredadera."
+ },
+ {
+  "name": "Carcaj veloz",
+  "aliases": [
+   "Carcaj Veloz",
+   "Swift Quiver"
+  ],
+  "level": 5,
+  "school": "Transmutación",
+  "castingTime": "1 acción adicional",
+  "range": "Toque",
+  "components": "V, S, M (un carcaj con al menos una pieza de munición)",
+  "duration": "Concentración, hasta 1 minuto",
+  "classes": [
+   "Explorador"
+  ],
+  "source": "Manual del Jugador",
+  "description": "Transmutas tu carcaj para que produzca munición no mágica sin fin. En cada uno de tus turnos hasta que el conjuro termine, puedes usar una acción adicional para hacer dos ataques con un arma que use munición de ese carcaj. Cada vez que haces un ataque así, una copia mágica de la munición aparece en tu mano, y la munición disparada se desvanece al impactar o fallar. Si el carcaj deja de estar en tu posesión, el conjuro termina."
+ },
+ {
+  "name": "Castigo desterrador",
+  "aliases": [
+   "Castigo Desterrador",
+   "Banishing Smite"
+  ],
+  "level": 5,
+  "school": "Abjuración",
+  "castingTime": "1 acción adicional",
+  "range": "Lanzador",
+  "components": "V",
+  "duration": "Concentración, hasta 1 minuto",
+  "classes": [
+   "Paladín"
+  ],
+  "source": "Manual del Jugador",
+  "damage": "5d10",
+  "description": "La próxima vez que impactes a una criatura con un ataque de arma antes de que el conjuro termine, el arma crepita de energía y el ataque inflige 5d10 de daño de fuerza adicional. Además, si el ataque deja al objetivo con 50 puntos de golpe o menos, lo destierras. Si es nativo de otro plano, regresa a su plano natal. Si es nativo de tu plano, queda incapacitado en un semiplano inofensivo mientras dure el conjuro y, cuando este termina, reaparece en el espacio que ocupaba (o en el más cercano libre)."
+ },
+ {
+  "name": "Conjurar ráfaga",
+  "aliases": [
+   "Conjurar Ráfaga",
+   "Conjurar lluvia de flechas",
+   "Conjure Volley"
+  ],
+  "level": 5,
+  "school": "Conjuración",
+  "castingTime": "1 acción",
+  "range": "45 m",
+  "components": "V, S, M (una pieza de munición o un arma arrojadiza)",
+  "duration": "Instantáneo",
+  "classes": [
+   "Explorador"
+  ],
+  "source": "Manual del Jugador",
+  "damage": "8d8",
+  "description": "Disparas una pieza de munición o lanzas un arma arrojadiza hacia un punto dentro del alcance y una lluvia de copias cae en un cilindro de 12 m de radio y 6 m de altura. Cada criatura en esa zona hace una tirada de salvación de Destreza: recibe 8d8 de daño del mismo tipo que el arma o munición si la falla, o la mitad si la supera."
+ },
+ {
+  "name": "Círculo de poder",
+  "aliases": [
+   "Círculo de Poder",
+   "Circle of Power"
+  ],
+  "level": 5,
+  "school": "Abjuración",
+  "castingTime": "1 acción",
+  "range": "Lanzador (radio de 9 m)",
+  "components": "V",
+  "duration": "Concentración, hasta 10 minutos",
+  "classes": [
+   "Paladín"
+  ],
+  "source": "Manual del Jugador",
+  "description": "Una energía divina irradia de ti y altera la magia a tu alrededor en un aura de 9 m de radio que se mueve contigo. Mientras dure el conjuro, cada criatura no hostil dentro del aura (tú incluido) tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos. Además, cuando una criatura afectada supera una salvación contra un conjuro o efecto mágico que permite recibir la mitad del daño, no recibe ningún daño."
+ },
+ {
+  "name": "Ola destructiva",
+  "aliases": [
+   "Ola Destructiva",
+   "Ola destructora",
+   "Destructive Wave"
+  ],
+  "level": 5,
+  "school": "Evocación",
+  "castingTime": "1 acción",
+  "range": "Lanzador (radio de 9 m)",
+  "components": "V",
+  "duration": "Instantáneo",
+  "classes": [
+   "Paladín"
+  ],
+  "source": "Manual del Jugador",
+  "damage": "5d6 + 5d6",
+  "description": "Golpeas el suelo y una onda de energía divina se expande desde ti. Cada criatura que elijas a 9 m o menos hace una tirada de salvación de Constitución. Si la falla, recibe 5d6 de daño de trueno y 5d6 de daño radiante o necrótico (a tu elección) y queda derribada. Si la supera, recibe la mitad del daño y no queda derribada."
+ },
+ {
+  "name": "Puerta arcana",
+  "aliases": [
+   "Puerta Arcana",
+   "Arcane Gate"
+  ],
+  "level": 6,
+  "school": "Conjuración",
+  "castingTime": "1 acción",
+  "range": "150 m",
+  "components": "V, S",
+  "duration": "Concentración, hasta 10 minutos",
+  "classes": [
+   "Brujo",
+   "Hechicero",
+   "Mago"
+  ],
+  "source": "Manual del Jugador",
+  "description": "Creas dos portales de teletransporte conectados: uno en un punto que puedas ver a 3 m o menos de ti y otro en un punto que puedas ver a 150 m o menos. Son discos circulares de 3 m de diámetro, en el suelo o en el aire, que solo funcionan por una de sus caras (tú decides cuál).\n\nCualquier criatura u objeto que entre por un portal sale por el otro como si fueran adyacentes; atravesar un portal por el lado que no funciona no tiene efecto. Mientras dure el conjuro, puedes usar una acción adicional para girar los portales y cambiar el lado activo."
+ },
+ {
+  "name": "Telepatía",
+  "aliases": [
+   "Telepathy"
+  ],
+  "level": 8,
+  "school": "Evocación",
+  "castingTime": "1 acción",
+  "range": "Ilimitado",
+  "components": "V, S, M (un par de anillos de plata unidos)",
+  "duration": "24 horas",
+  "classes": [
+   "Mago"
+  ],
+  "source": "Manual del Jugador",
+  "description": "Creas un vínculo telepático entre tú y una criatura voluntaria que conozcas. Puede estar en cualquier lugar del mismo plano de existencia. Hasta que el conjuro termine, ambos podéis compartir al instante palabras, imágenes, sonidos y otros mensajes sensoriales, y la criatura sabe quién eres. El conjuro permite que una criatura con Inteligencia 1 o más entienda el significado de tus palabras y el sentido general de tus mensajes."
+ },
+ {
+  "name": "Tsunami",
+  "aliases": [],
+  "level": 8,
+  "school": "Conjuración",
+  "castingTime": "1 minuto",
+  "range": "A la vista",
+  "components": "V, S",
+  "duration": "Concentración, hasta 6 asaltos",
+  "classes": [
+   "Druida"
+  ],
+  "source": "Manual del Jugador",
+  "damage": "6d10",
+  "description": "Un muro de agua aparece en un punto que elijas dentro del alcance: hasta 90 m de largo, 90 m de alto y 15 m de grosor, y dura mientras dure el conjuro.\n\nCuando aparece, cada criatura dentro de su zona hace una tirada de salvación de Fuerza: recibe 6d10 de daño contundente si la falla, o la mitad si la supera.\n\nAl principio de cada uno de tus turnos tras su aparición, el muro, junto con las criaturas que contenga, avanza 15 m alejándose de ti. Cualquier criatura Enorme o menor dentro del muro, o en un espacio en el que entre, debe superar una salvación de Fuerza o recibir 5d10 de daño contundente (una vez por asalto). Al final de cada turno la altura del muro se reduce 15 m y el daño posterior se reduce en 1d10; si llega a 0 m de altura, el conjuro termina.\n\nUna criatura atrapada puede nadar con una prueba de Fuerza (Atletismo) contra tu CD; si la falla, no puede moverse. Una criatura que sale del muro cae al suelo."
+ },
+ {
+  "name": "Palabra de poder: sanar",
+  "aliases": [
+   "Palabra de Poder: Sanar",
+   "Power Word Heal"
+  ],
+  "level": 9,
+  "school": "Evocación",
+  "castingTime": "1 acción",
+  "range": "Toque",
+  "components": "V, S",
+  "duration": "Instantáneo",
+  "classes": [
+   "Bardo"
+  ],
+  "source": "Manual del Jugador",
+  "description": "Una oleada de energía curativa recorre a la criatura que tocas. Recupera todos sus puntos de golpe. Si estaba hechizada, asustada, paralizada o aturdida, ese estado termina. Si estaba derribada, puede usar su reacción para levantarse. Este conjuro no afecta a muertos vivientes ni a autómatas."
+ },
+ {
+  "name": "Tronar",
+  "aliases": [
+   "Thunderclap"
+  ],
+  "level": 0,
+  "school": "Evocación",
+  "castingTime": "1 acción",
+  "range": "Lanzador (radio de 1,5 m)",
+  "components": "S",
+  "duration": "Instantáneo",
+  "classes": [
+   "Bardo",
+   "Brujo",
+   "Druida",
+   "Hechicero",
+   "Mago"
+  ],
+  "source": "Guía de Xanathar",
+  "damage": "1d6",
+  "description": "Provocas un estruendo atronador audible a 30 m. Cada criatura que no seas tú a 1,5 m o menos debe superar una tirada de salvación de Constitución o recibir 1d6 de daño de trueno.\n\nEl daño aumenta en 1d6 al llegar a nivel 5 (2d6), 11 (3d6) y 17 (4d6)."
+ },
+ {
+  "name": "Palabra de resplandor",
+  "aliases": [
+   "Word of Radiance"
+  ],
+  "level": 0,
+  "school": "Evocación",
+  "castingTime": "1 acción",
+  "range": "1,5 m",
+  "components": "V, M (un símbolo sagrado)",
+  "duration": "Instantáneo",
+  "classes": [
+   "Clérigo"
+  ],
+  "source": "Guía de Xanathar",
+  "damage": "1d6",
+  "description": "Pronuncias una palabra divina y una luz abrasadora brota de ti. Cada criatura de tu elección que puedas ver dentro del alcance debe superar una tirada de salvación de Constitución o recibir 1d6 de daño radiante.\n\nEl daño aumenta en 1d6 al llegar a nivel 5 (2d6), 11 (3d6) y 17 (4d6)."
+ },
+ {
+  "name": "Tañido por los muertos",
+  "aliases": [
+   "Toll the Dead"
+  ],
+  "level": 0,
+  "school": "Nigromancia",
+  "castingTime": "1 acción",
+  "range": "18 m",
+  "components": "V, S",
+  "duration": "Instantáneo",
+  "classes": [
+   "Brujo",
+   "Clérigo",
+   "Mago"
+  ],
+  "source": "Guía de Xanathar",
+  "damage": "1d8 / 1d12",
+  "description": "Señalas a una criatura que puedas ver dentro del alcance y suena un doble de campana lúgubre a su alrededor. Debe superar una tirada de salvación de Sabiduría o recibir 1d8 de daño necrótico. Si le falta algún punto de golpe, el daño es 1d12.\n\nEl daño aumenta en un dado al llegar a nivel 5 (2d8 o 2d12), 11 (3d8 o 3d12) y 17 (4d8 o 4d12)."
+ },
+ {
+  "name": "Fragmento mental",
+  "aliases": [
+   "Mind Sliver"
+  ],
+  "level": 0,
+  "school": "Encantamiento",
+  "castingTime": "1 acción",
+  "range": "18 m",
+  "components": "V",
+  "duration": "1 asalto",
+  "classes": [
+   "Brujo",
+   "Hechicero",
+   "Mago"
+  ],
+  "source": "Caldero de Tasha",
+  "damage": "1d6",
+  "description": "Clavas una astilla de energía psíquica en la mente de una criatura que puedas ver dentro del alcance. Debe superar una tirada de salvación de Inteligencia o recibir 1d6 de daño psíquico y restar 1d4 a la siguiente tirada de salvación que haga antes del final de tu siguiente turno.\n\nEl daño aumenta en 1d6 al llegar a nivel 5 (2d6), 11 (3d6) y 17 (4d6)."
+ },
+ {
+  "name": "Cuchillo de hielo",
+  "aliases": [
+   "Ice Knife"
+  ],
+  "level": 1,
+  "school": "Conjuración",
+  "castingTime": "1 acción",
+  "range": "18 m",
+  "components": "S, M (una gota de agua o un trozo de hielo)",
+  "duration": "Instantáneo",
+  "classes": [
+   "Druida",
+   "Hechicero",
+   "Mago"
+  ],
+  "source": "Guía de Xanathar",
+  "damage": "1d10 + 2d6",
+  "description": "Lanzas un fragmento de hielo contra una criatura dentro del alcance. Haz un ataque de conjuro a distancia; si impacta, recibe 1d10 de daño perforante. Impacte o falle, el fragmento estalla: el objetivo y cada criatura a 1,5 m o menos de él deben superar una tirada de salvación de Destreza o recibir 2d6 de daño de frío.",
+  "higherLevels": "Con un espacio de nivel 2 o superior, el daño de frío aumenta en 1d6 por cada nivel por encima del 1."
+ },
+ {
+  "name": "Clavo mental",
+  "aliases": [
+   "Mind Spike"
+  ],
+  "level": 2,
+  "school": "Adivinación",
+  "castingTime": "1 acción",
+  "range": "18 m",
+  "components": "S",
+  "duration": "Concentración, hasta 1 hora",
+  "classes": [
+   "Brujo",
+   "Hechicero",
+   "Mago"
+  ],
+  "source": "Guía de Xanathar",
+  "damage": "3d8",
+  "description": "Hundes un pico de energía psíquica en la mente de una criatura que puedas ver dentro del alcance. Hace una tirada de salvación de Sabiduría: recibe 3d8 de daño psíquico si la falla, o la mitad si la supera. Si la falla, además siempre sabes dónde está mientras dure el conjuro, aunque solo mientras ambos estéis en el mismo plano, y no puede volverse invisible para ti ni ocultarse de ti.",
+  "higherLevels": "Con un espacio de nivel 3 o superior, el daño aumenta en 1d8 por cada nivel por encima del 2."
+ },
+ {
+  "name": "Aliento de dragón",
+  "aliases": [
+   "Aliento de Dragón",
+   "Dragon's Breath"
+  ],
+  "level": 2,
+  "school": "Transmutación",
+  "castingTime": "1 acción adicional",
+  "range": "Toque",
+  "components": "V, S, M (un pimiento picante)",
+  "duration": "Concentración, hasta 1 minuto",
+  "classes": [
+   "Hechicero",
+   "Mago"
+  ],
+  "source": "Guía de Xanathar",
+  "damage": "3d6",
+  "description": "Tocas a una criatura voluntaria y le das el poder de exhalar energía mágica. Elige ácido, frío, fuego, relámpago o veneno. Hasta que el conjuro termine, la criatura puede usar una acción para exhalar esa energía en un cono de 4,5 m. Cada criatura en el cono hace una tirada de salvación de Destreza: recibe 3d6 de daño del tipo elegido si la falla, o la mitad si la supera.",
+  "higherLevels": "Con un espacio de nivel 3 o superior, el daño aumenta en 1d6 por cada nivel por encima del 2."
+ },
+ {
+  "name": "Esfera vitriólica",
+  "aliases": [
+   "Esfera Vitriólica",
+   "Vitriolic Sphere"
+  ],
+  "level": 4,
+  "school": "Evocación",
+  "castingTime": "1 acción",
+  "range": "45 m",
+  "components": "V, S, M (una gota de bilis de babosa gigante)",
+  "duration": "Instantáneo",
+  "classes": [
+   "Hechicero",
+   "Mago"
+  ],
+  "source": "Guía de Xanathar",
+  "damage": "10d4 + 5d4",
+  "description": "Lanzas una bola de ácido esmeralda que estalla en una esfera de 6 m de radio en un punto dentro del alcance. Cada criatura en la zona hace una tirada de salvación de Destreza. Si la falla, recibe 10d4 de daño de ácido y otros 5d4 al final de su siguiente turno. Si la supera, recibe la mitad del daño inicial y nada más.",
+  "higherLevels": "Con un espacio de nivel 5 o superior, el daño inicial aumenta en 2d4 por cada nivel por encima del 4."
+ },
+ {
+  "name": "Hechizar monstruo",
+  "aliases": [
+   "Charm Monster"
+  ],
+  "level": 4,
+  "school": "Encantamiento",
+  "castingTime": "1 acción",
+  "range": "9 m",
+  "components": "V, S",
+  "duration": "1 hora",
+  "classes": [
+   "Bardo",
+   "Brujo",
+   "Druida",
+   "Hechicero",
+   "Mago"
+  ],
+  "source": "Guía de Xanathar",
+  "description": "Intentas hechizar a una criatura que puedas ver dentro del alcance. Hace una tirada de salvación de Sabiduría, con ventaja si tú o tus compañeros estáis luchando contra ella. Si la falla, queda hechizada por ti hasta que el conjuro termine o hasta que tú o tus compañeros le hagáis daño. La criatura te considera un conocido amistoso. Cuando el conjuro termina, sabe que la hechizaste.",
+  "higherLevels": "Con un espacio de nivel 5 o superior, puedes elegir una criatura adicional por cada nivel por encima del 4. Deben estar a 9 m o menos entre sí."
+ },
+ {
+  "name": "Estática sináptica",
+  "aliases": [
+   "Estática Sináptica",
+   "Synaptic Static"
+  ],
+  "level": 5,
+  "school": "Encantamiento",
+  "castingTime": "1 acción",
+  "range": "36 m",
+  "components": "V, S",
+  "duration": "Instantáneo",
+  "classes": [
+   "Bardo",
+   "Brujo",
+   "Hechicero",
+   "Mago"
+  ],
+  "source": "Guía de Xanathar",
+  "damage": "8d6",
+  "description": "Eliges un punto dentro del alcance y una descarga de energía psíquica estalla en una esfera de 6 m de radio. Cada criatura en la zona (salvo las de Inteligencia 2 o menos) hace una tirada de salvación de Inteligencia: recibe 8d6 de daño psíquico si la falla, o la mitad si la supera.\n\nSi la falla, además queda aturdida mentalmente durante 1 minuto: resta 1d6 a sus tiradas de ataque, pruebas de característica y salvaciones de Constitución para mantener la concentración. Repite la salvación de Inteligencia al final de cada uno de sus turnos y el efecto termina si la supera."
+ },
+ {
+  "name": "Golpe de viento acerado",
+  "aliases": [
+   "Golpe de Viento Acerado",
+   "Steel Wind Strike"
+  ],
+  "level": 5,
+  "school": "Conjuración",
+  "castingTime": "1 acción",
+  "range": "9 m",
+  "components": "S, M (un arma cuerpo a cuerpo que valga al menos 1 pp)",
+  "duration": "Instantáneo",
+  "classes": [
+   "Explorador",
+   "Mago"
+  ],
+  "source": "Guía de Xanathar",
+  "damage": "6d10",
+  "description": "Blandes el arma usada en el conjuro y te desvaneces para golpear como el viento. Elige hasta cinco criaturas que puedas ver dentro del alcance y haz un ataque de conjuro cuerpo a cuerpo contra cada una. Si impacta, recibe 6d10 de daño de fuerza.\n\nDespués puedes teletransportarte a un espacio sin ocupar que puedas ver a 1,5 m o menos de una de las criaturas a las que hayas atacado, hayas impactado o no."
+ },
+ {
+  "name": "Invocar bestia",
+  "aliases": [
+   "Summon Beast"
+  ],
+  "level": 2,
+  "school": "Conjuración",
+  "castingTime": "1 acción",
+  "range": "27 m",
+  "components": "V, S, M (una pluma, un mechón de pelo y una cola de pez dentro de una bellota dorada que valga al menos 200 po)",
+  "duration": "Concentración, hasta 1 hora",
+  "classes": [
+   "Druida",
+   "Explorador"
+  ],
+  "source": "Caldero de Tasha",
+  "description": "Invocas un espíritu bestial que aparece en un espacio sin ocupar que puedas ver dentro del alcance. Eliges su entorno (Aire, Tierra o Agua) y usa el perfil de Espíritu bestial, que mejora con el nivel del espacio usado. Desaparece si llega a 0 puntos de golpe o cuando el conjuro termina.\n\nEs amistoso contigo y tus compañeros, comparte tu iniciativa y actúa justo después de ti. Obedece tus órdenes verbales (no requieren acción); si no le das ninguna, se defiende pero no hace nada más.",
+  "higherLevels": "Usa el nivel del espacio en el perfil de la criatura: aumentan su CA, sus puntos de golpe, su daño y su número de ataques."
+ },
+ {
+  "name": "Invocar feérico",
+  "aliases": [
+   "Summon Fey"
+  ],
+  "level": 3,
+  "school": "Conjuración",
+  "castingTime": "1 acción",
+  "range": "27 m",
+  "components": "V, S, M (una flor dorada que valga al menos 300 po)",
+  "duration": "Concentración, hasta 1 hora",
+  "classes": [
+   "Brujo",
+   "Druida",
+   "Explorador",
+   "Mago"
+  ],
+  "source": "Caldero de Tasha",
+  "description": "Invocas un espíritu feérico que aparece en un espacio sin ocupar que puedas ver dentro del alcance. Eliges su ánimo (Furioso, Alegre o Engañoso) y usa el perfil de Espíritu feérico, que mejora con el nivel del espacio usado. Puede teletransportarse distancias cortas y su ánimo añade un efecto al hacerlo. Desaparece si llega a 0 puntos de golpe o cuando el conjuro termina.\n\nEs amistoso contigo y tus compañeros, comparte tu iniciativa, actúa justo después de ti y obedece tus órdenes verbales (no requieren acción).",
+  "higherLevels": "Usa el nivel del espacio en el perfil de la criatura."
+ },
+ {
+  "name": "Invocar muerto viviente",
+  "aliases": [
+   "Summon Undead"
+  ],
+  "level": 3,
+  "school": "Nigromancia",
+  "castingTime": "1 acción",
+  "range": "27 m",
+  "components": "V, S, M (una calavera dorada que valga al menos 300 po)",
+  "duration": "Concentración, hasta 1 hora",
+  "classes": [
+   "Brujo",
+   "Mago"
+  ],
+  "source": "Caldero de Tasha",
+  "description": "Invocas un espíritu no muerto que aparece en un espacio sin ocupar que puedas ver dentro del alcance. Eliges su forma (Fantasmal, Putrefacto o Esquelético) y usa el perfil de Espíritu no muerto, que mejora con el nivel del espacio usado. Desaparece si llega a 0 puntos de golpe o cuando el conjuro termina.\n\nEs amistoso contigo y tus compañeros, comparte tu iniciativa, actúa justo después de ti y obedece tus órdenes verbales (no requieren acción).",
+  "higherLevels": "Usa el nivel del espacio en el perfil de la criatura."
+ },
+ {
+  "name": "Invocar aberración",
+  "aliases": [
+   "Summon Aberration"
+  ],
+  "level": 4,
+  "school": "Conjuración",
+  "castingTime": "1 acción",
+  "range": "27 m",
+  "components": "V, S, M (un tentáculo en conserva y un globo ocular en un vial con incrustaciones de platino que valga al menos 400 po)",
+  "duration": "Concentración, hasta 1 hora",
+  "classes": [
+   "Brujo",
+   "Mago"
+  ],
+  "source": "Caldero de Tasha",
+  "description": "Invocas un espíritu aberrante que aparece en un espacio sin ocupar que puedas ver dentro del alcance. Eliges su forma (Contemplador, Slaad o Engendro estelar) y usa el perfil de Espíritu aberrante, que mejora con el nivel del espacio usado. Desaparece si llega a 0 puntos de golpe o cuando el conjuro termina.\n\nEs amistoso contigo y tus compañeros, comparte tu iniciativa, actúa justo después de ti y obedece tus órdenes verbales (no requieren acción).",
+  "higherLevels": "Usa el nivel del espacio en el perfil de la criatura."
+ },
+ {
+  "name": "Invocar autómata",
+  "aliases": [
+   "Summon Construct"
+  ],
+  "level": 4,
+  "school": "Conjuración",
+  "castingTime": "1 acción",
+  "range": "27 m",
+  "components": "V, S, M (una piedra ornamentada y una caja metálica que valgan al menos 400 po)",
+  "duration": "Concentración, hasta 1 hora",
+  "classes": [
+   "Mago"
+  ],
+  "source": "Caldero de Tasha",
+  "description": "Invocas el espíritu de un autómata que aparece en un espacio sin ocupar que puedas ver dentro del alcance. Eliges su material (Arcilla, Metal o Piedra) y usa el perfil de Espíritu autómata, que mejora con el nivel del espacio usado. Desaparece si llega a 0 puntos de golpe o cuando el conjuro termina.\n\nEs amistoso contigo y tus compañeros, comparte tu iniciativa, actúa justo después de ti y obedece tus órdenes verbales (no requieren acción).",
+  "higherLevels": "Usa el nivel del espacio en el perfil de la criatura."
+ },
+ {
+  "name": "Invocar elemental",
+  "aliases": [
+   "Summon Elemental"
+  ],
+  "level": 4,
+  "school": "Conjuración",
+  "castingTime": "1 acción",
+  "range": "27 m",
+  "components": "V, S, M (aire, una piedrecita, ceniza y agua dentro de un vial con incrustaciones de oro que valga al menos 400 po)",
+  "duration": "Concentración, hasta 1 hora",
+  "classes": [
+   "Druida",
+   "Explorador",
+   "Mago"
+  ],
+  "source": "Caldero de Tasha",
+  "description": "Invocas un espíritu elemental que aparece en un espacio sin ocupar que puedas ver dentro del alcance. Eliges su elemento (Aire, Tierra, Fuego o Agua) y usa el perfil de Espíritu elemental, que mejora con el nivel del espacio usado. Desaparece si llega a 0 puntos de golpe o cuando el conjuro termina.\n\nEs amistoso contigo y tus compañeros, comparte tu iniciativa, actúa justo después de ti y obedece tus órdenes verbales (no requieren acción).",
+  "higherLevels": "Usa el nivel del espacio en el perfil de la criatura."
+ },
+ {
+  "name": "Invocar celestial",
+  "aliases": [
+   "Summon Celestial"
+  ],
+  "level": 5,
+  "school": "Conjuración",
+  "castingTime": "1 acción",
+  "range": "27 m",
+  "components": "V, S, M (un relicario dorado que valga al menos 500 po)",
+  "duration": "Concentración, hasta 1 hora",
+  "classes": [
+   "Clérigo",
+   "Paladín"
+  ],
+  "source": "Caldero de Tasha",
+  "description": "Invocas un espíritu celestial que aparece en un espacio sin ocupar que puedas ver dentro del alcance. Eliges su forma (Vengador o Defensor) y usa el perfil de Espíritu celestial, que mejora con el nivel del espacio usado. Puede curar a otra criatura una vez al día. Desaparece si llega a 0 puntos de golpe o cuando el conjuro termina.\n\nEs amistoso contigo y tus compañeros, comparte tu iniciativa, actúa justo después de ti y obedece tus órdenes verbales (no requieren acción).",
+  "higherLevels": "Usa el nivel del espacio en el perfil de la criatura."
+ },
+ {
+  "name": "Invocar infernal",
+  "aliases": [
+   "Summon Fiend"
+  ],
+  "level": 6,
+  "school": "Conjuración",
+  "castingTime": "1 acción",
+  "range": "27 m",
+  "components": "V, S, M (sangre humanoide dentro de un vial de rubí que valga al menos 600 po)",
+  "duration": "Concentración, hasta 1 hora",
+  "classes": [
+   "Brujo",
+   "Mago"
+  ],
+  "source": "Caldero de Tasha",
+  "description": "Invocas un espíritu infernal que aparece en un espacio sin ocupar que puedas ver dentro del alcance. Eliges su tipo (Demonio, Diablo o Yugoloth) y usa el perfil de Espíritu infernal, que mejora con el nivel del espacio usado. Desaparece si llega a 0 puntos de golpe o cuando el conjuro termina.\n\nEs amistoso contigo y tus compañeros, comparte tu iniciativa, actúa justo después de ti y obedece tus órdenes verbales (no requieren acción).",
+  "higherLevels": "Usa el nivel del espacio en el perfil de la criatura."
+ },
+ {
+  "name": "Caldero burbujeante de Tasha",
+  "aliases": [
+   "Tasha's Bubbling Cauldron"
+  ],
+  "level": 6,
+  "school": "Conjuración",
+  "castingTime": "1 acción",
+  "range": "1,5 m",
+  "components": "V, S, M (un cucharón dorado que valga al menos 500 po)",
+  "duration": "10 minutos",
+  "classes": [
+   "Brujo",
+   "Mago"
+  ],
+  "source": "Caldero de Tasha",
+  "description": "Haces aparecer un caldero con patas en un espacio sin ocupar de suelo dentro del alcance. Elige una poción común o poco común que conozcas: el caldero se llena con ella, con suficiente cantidad para un número de frascos igual a tu modificador por aptitud mágica (mínimo 1). Como acción adicional, cualquier criatura a su lado puede sacar un frasco.\n\nCuando el conjuro termina, el caldero desaparece junto con la poción que quede dentro."
+ },
+ {
+  "name": "Explosión agonizante",
+  "aliases": [
+   "Explosión Agonizante",
+   "Agonizing Blast"
+  ],
+  "level": 0,
+  "school": "Invocación sobrenatural",
+  "castingTime": "Pasiva",
+  "range": "—",
+  "components": "—",
+  "duration": "Permanente",
+  "classes": [
+   "Brujo"
+  ],
+  "source": "Invocación de brujo (no es un conjuro)",
+  "description": "Invocación sobrenatural. Requisito: conocer el truco descarga sobrenatural.\n\nCuando lanzas descarga sobrenatural, sumas tu modificador de Carisma al daño de cada rayo que impacte."
+ },
+ {
+  "name": "Lanza sobrenatural",
+  "aliases": [
+   "Lanza Sobrenatural",
+   "Eldritch Spear"
+  ],
+  "level": 0,
+  "school": "Invocación sobrenatural",
+  "castingTime": "Pasiva",
+  "range": "—",
+  "components": "—",
+  "duration": "Permanente",
+  "classes": [
+   "Brujo"
+  ],
+  "source": "Invocación de brujo (no es un conjuro)",
+  "description": "Invocación sobrenatural. Requisito: conocer el truco descarga sobrenatural.\n\nEl alcance de tu descarga sobrenatural pasa a ser de 90 m."
+ },
+ {
+  "name": "Armadura de las sombras",
+  "aliases": [
+   "Armadura de las Sombras",
+   "Armor of Shadows"
+  ],
+  "level": 0,
+  "school": "Invocación sobrenatural",
+  "castingTime": "Pasiva",
+  "range": "—",
+  "components": "—",
+  "duration": "Permanente",
+  "classes": [
+   "Brujo"
+  ],
+  "source": "Invocación de brujo (no es un conjuro)",
+  "description": "Invocación sobrenatural.\n\nPuedes lanzar armadura de mago sobre ti mismo a voluntad, sin gastar un espacio de conjuro ni componentes materiales."
+ },
+ {
+  "name": "Máscara de muchas caras",
+  "aliases": [
+   "Máscara de Muchas Caras",
+   "Mask of Many Faces"
+  ],
+  "level": 0,
+  "school": "Invocación sobrenatural",
+  "castingTime": "Pasiva",
+  "range": "—",
+  "components": "—",
+  "duration": "Permanente",
+  "classes": [
+   "Brujo"
+  ],
+  "source": "Invocación de brujo (no es un conjuro)",
+  "description": "Invocación sobrenatural.\n\nPuedes lanzar disfrazarse a voluntad, sin gastar un espacio de conjuro."
+ },
+ {
+  "name": "Visión del diablo",
+  "aliases": [
+   "Visión del Diablo",
+   "Devil's Sight"
+  ],
+  "level": 0,
+  "school": "Invocación sobrenatural",
+  "castingTime": "Pasiva",
+  "range": "—",
+  "components": "—",
+  "duration": "Permanente",
+  "classes": [
+   "Brujo"
+  ],
+  "source": "Invocación de brujo (no es un conjuro)",
+  "description": "Invocación sobrenatural.\n\nPuedes ver con normalidad en la oscuridad, tanto mágica como no mágica, hasta una distancia de 36 m."
+ },
+ {
+  "name": "Mirada de dos mentes",
+  "aliases": [
+   "Mirada de Dos Mentes",
+   "Gaze of Two Minds"
+  ],
+  "level": 0,
+  "school": "Invocación sobrenatural",
+  "castingTime": "Pasiva",
+  "range": "—",
+  "components": "—",
+  "duration": "Permanente",
+  "classes": [
+   "Brujo"
+  ],
+  "source": "Invocación de brujo (no es un conjuro)",
+  "description": "Invocación sobrenatural.\n\nPuedes usar tu acción para tocar a un humanoide voluntario y percibir a través de sus sentidos hasta el final de tu siguiente turno. Mientras la criatura esté en el mismo plano que tú, puedes usar tu acción en turnos posteriores para mantener la conexión. Mientras tanto, estás ciego y sordo respecto a tu propio entorno."
+ },
+ {
+  "name": "Libro de secretos antiguos",
+  "aliases": [
+   "Libro de Secretos Antiguos",
+   "Book of Ancient Secrets"
+  ],
+  "level": 0,
+  "school": "Invocación sobrenatural",
+  "castingTime": "Pasiva",
+  "range": "—",
+  "components": "—",
+  "duration": "Permanente",
+  "classes": [
+   "Brujo"
+  ],
+  "source": "Invocación de brujo (no es un conjuro)",
+  "description": "Invocación sobrenatural. Requisito: Pacto del grimorio.\n\nPuedes inscribir rituales en tu Libro de las sombras. Elige dos conjuros de nivel 1 con la etiqueta ritual de la lista de cualquier clase; aparecen en el libro y no cuentan como conjuros conocidos. Con el libro en la mano, puedes lanzarlos como rituales, pero no de otra forma.\n\nDurante tus aventuras puedes añadir otros rituales que encuentres. El nivel del conjuro no puede superar la mitad de tu nivel de brujo (redondeando hacia arriba) y debe haber espacio en el libro. Copiarlo cuesta 2 horas y 50 po por nivel del conjuro."
+ },
+ {
+  "name": "Sed de la hoja",
+  "aliases": [
+   "Sed de la Hoja",
+   "Thirsting Blade"
+  ],
+  "level": 0,
+  "school": "Invocación sobrenatural",
+  "castingTime": "Pasiva",
+  "range": "—",
+  "components": "—",
+  "duration": "Permanente",
+  "classes": [
+   "Brujo"
+  ],
+  "source": "Invocación de brujo (no es un conjuro)",
+  "description": "Invocación sobrenatural. Requisitos: nivel 5 de brujo y Pacto del filo.\n\nCuando realizas la acción de Atacar en tu turno, puedes atacar dos veces con tu arma de pacto en lugar de una."
+ }
+]

@@ -1,20 +1,22 @@
-# D&D 5e Spells - Consolidated Database
+# D&D 5e (reglas 2014) — Conjuros en castellano
 
-Base de datos consolidada de conjuros de D&D 5e en español, con datos de dados de efecto incluidos.
+Base de conjuros de D&D 5.ª edición (reglas de 2014, no 2024), en castellano, para la app Errantes.
 
-## Fuentes
+## Contenido
 
-1. **Jtachan/DnD-5.5-Spells-ES** — Conjuros en español (fuente principal)
-2. **Open5e API** — SRD oficial en inglés (rellena huecos)
-3. **dnd5eapi.co** — API de D&D 5e en inglés (rellena huecos restantes)
-4. **Marc696/dados_efecto** — Datos de dados de efecto/daño
+- `data/srd_5.1_es.json`: los 319 conjuros del **SRD 5.1 oficial en castellano**, con nombre, texto, escuela, nivel, tiempo de lanzamiento, alcance, componentes, duración y listas de clase oficiales.
+- `data/extra_5e.json`: conjuros de 5e que no están en el SRD (Manual del Jugador, Guía de Xanathar y Caldero de Tasha). Los datos de juego son los oficiales. La descripción está redactada para este repositorio y no es el texto de los libros. También incluye las invocaciones sobrenaturales del brujo, marcadas como tales porque no son conjuros.
+- `aliases`: nombres antiguos o en inglés de cada conjuro. La app los usa para reconocer los conjuros ya guardados en las fichas.
 
-## Cómo funciona
+## Generar
 
-El archivo `build_spells_repo.js` se ejecuta automáticamente vía GitHub Actions. Descarga las 4 fuentes, las fusiona, deduplica, y genera:
+```
+node build_spells_repo.js
+```
 
-- `spells_consolidated.json` — versión legible (con formato)
-- `spells_consolidated.min.json` — versión minificada (para producción)
+Genera `spells_consolidated.json` y `spells_consolidated.min.json`. GitHub Actions lo ejecuta automáticamente al cambiar el script (o a mano desde Actions). Si solo cambias `data/`, ejecuta el script en local y sube también los JSON generados.
+
+Campos: `name, aliases, level, school, ritual, concentration, castingTime, range, components, duration, description (HTML), classes, source, damage`.
 
 ## Uso
 
@@ -22,6 +24,6 @@ El archivo `build_spells_repo.js` se ejecuta automáticamente vía GitHub Action
 https://raw.githubusercontent.com/Marc696/dnd-spells-consolidated/main/spells_consolidated.min.json
 ```
 
-## Regenerar
+## Atribución
 
-Para regenerar el JSON, ve a la pestaña **Actions** del repo y ejecuta manualmente el workflow "Build Consolidated Spells JSON", o simplemente haz push de cualquier cambio a `build_spells_repo.js`.
+Este trabajo incluye material del Documento de Referencia del Sistema 5.1 (SRD 5.1) de Wizards of the Coast LLC, disponible en https://dnd.wizards.com/resources/systems-reference-document. El SRD 5.1 se publica bajo la licencia Creative Commons Atribución 4.0 Internacional, disponible en https://creativecommons.org/licenses/by/4.0/legalcode.
