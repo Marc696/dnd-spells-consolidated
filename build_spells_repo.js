@@ -64,6 +64,31 @@ for (const s of all) {
     }
 }
 
+// Invocaciones sobrenaturales del brujo (archivo aparte: no son conjuros)
+const KINDS = new Set(["modifica", "voluntad", "una_vez", "rasgo"])
+const invocations = read("data/invocations.json")
+    .map((inv) => {
+        if (!KINDS.has(inv.kind)) throw new Error(`${inv.name}: tipo ${inv.kind}`)
+        for (const ref of [inv.spell, inv.requires]) {
+            if (ref && !seen.has(ref.toLowerCase())) throw new Error(`${inv.name}: conjuro desconocido "${ref}"`)
+        }
+        return {
+            name: inv.name,
+            aliases: inv.aliases || [],
+            level: inv.level || 0,
+            pact: inv.pact || null,
+            requires: inv.requires ? seen.get(inv.requires.toLowerCase()) : null,
+            kind: inv.kind,
+            spell: inv.spell ? seen.get(inv.spell.toLowerCase()) : null,
+            note: inv.note,
+            description: toHtml(inv.description),
+            source: inv.source,
+        }
+    })
+    .sort((a, b) => a.name.localeCompare(b.name, "es"))
+
 fs.writeFileSync("spells_consolidated.json", JSON.stringify(all, null, 2) + "\n")
 fs.writeFileSync("spells_consolidated.min.json", JSON.stringify(all))
-console.log(`OK: ${all.length} entradas (${srd.length} SRD, ${extra.length} extra)`)
+fs.writeFileSync("invocations.json", JSON.stringify(invocations, null, 2) + "\n")
+fs.writeFileSync("invocations.min.json", JSON.stringify(invocations))
+console.log(`OK: ${all.length} entradas (${srd.length} SRD, ${extra.length} extra) + ${invocations.length} invocaciones`)
